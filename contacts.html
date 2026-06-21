@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Baby Boom - Контакты</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1>Baby Boom</h1>
+                <p class="slogan">Детская одежда в Нальчике</p>
+            </div>
+            <nav class="nav">
+                <ul>
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="catalog.html">Каталог</a></li>
+                    <li><a href="contacts.html" class="active">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="contacts-page">
+            <div class="container">
+                <h2>Контакты</h2>
+                
+                <div class="contacts-grid">
+                    <!-- Контактная информация -->
+                    <aside class="contacts-info">
+                        <h3>Свяжитесь с нами</h3>
+                        <div class="contact-item">
+                            <div>
+                                <strong>Адрес:</strong>
+                                <p>г. Нальчик, проспект Ленина, 16</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div>
+                                <strong>Телефон:</strong>
+                                <p>+7 (8662) 77-77-77</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div>
+                                <strong>Email:</strong>
+                                <p>info@babyboom.ru</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div>
+                                <strong>Часы работы:</strong>
+                                <p>Ежедневно с 10:00 до 20:00</p>
+                            </div>
+                        </div>
+                    </aside>
+
+                    <!-- Форма обратной связи -->
+                    <article class="contact-form">
+                        <h3>Напишите нам</h3>
+                        <form id="contactForm">
+                            <div class="form-group">
+                                <label for="name">Ваше имя *</label>
+                                <input type="text" id="name" name="name" 
+                                       placeholder="Иван Петров" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email">Email *</label>
+                                <input type="email" id="email" name="email" 
+                                       placeholder="ivan@example.com" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="phone">Телефон</label>
+                                <input type="tel" id="phone" name="phone" 
+                                       placeholder="+7 (999) 123-45-67">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="subject">Тема</label>
+                                <select id="subject" name="subject">
+                                    <option value="order">Вопрос о заказе</option>
+                                    <option value="product">Вопрос о товаре</option>
+                                    <option value="delivery">Вопрос о доставке</option>
+                                    <option value="other">Другое</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message">Сообщение *</label>
+                                <textarea id="message" name="message" rows="5" 
+                                          placeholder="Опишите ваш вопрос..." required></textarea>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="priority">Приоритет</label>
+                                <input type="range" id="priority" name="priority" 
+                                       min="1" max="5" value="3">
+                                <span id="priorityDisplay">Средний</span>
+                            </div>
+
+                            <div class="form-group">
+                                <label>
+                                    <input type="checkbox" name="subscribe" checked>
+                                    Подписаться на новости
+                                </label>
+                            </div>
+
+                            <button type="submit" class="btn">Отправить сообщение</button>
+                            <button type="reset" class="btn btn-secondary">Очистить</button>
+                        </form>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>Baby Boom</h4>
+                    <p>Детская одежда в Нальчике</p>
+                    <p>© 2026 Все права защищены</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Контакты</h4>
+                    <p>Адрес: пр. Ленина, 16</p>
+                    <p>Телефон: +7 (8662) 77-77-77</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Соцсети</h4>
+                    <a href="#">Instagram</a> | <a href="#">VK</a> | <a href="#">Telegram</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Отображение приоритета
+        const priorityRange = document.getElementById('priority');
+        const priorityDisplay = document.getElementById('priorityDisplay');
+        const priorityMap = ['', 'Низкий', 'Средний', 'Высокий', 'Очень высокий', 'Критичный'];
+        
+        priorityRange.addEventListener('input', function() {
+            priorityDisplay.textContent = priorityMap[this.value];
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Baby Boom - Каталог</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1>Baby Boom</h1>
+                <p class="slogan">Детская одежда в Нальчике</p>
+            </div>
+            <nav class="nav">
+                <ul>
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="catalog.html" class="active">Каталог</a></li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="catalog-page">
+            <div class="container">
+                <h2>Каталог товаров</h2>
+                
+                <!-- Боковая панель с фильтрами (использование <aside>) -->
+                <aside class="filters">
+                    <h3>Фильтры</h3>
+                    <form id="filterForm">
+                        <div class="filter-group">
+                            <label for="category">Категория</label>
+                            <select id="category" name="category">
+                                <option value="all">Все категории</option>
+                                <option value="newborn">Для новорожденных</option>
+                                <option value="toddler">Малыши (1-3 года)</option>
+                                <option value="kids">Дети (4-7 лет)</option>
+                            </select>
+                        </div>
+
+                        <div class="filter-group">
+                            <label for="size">Размер</label>
+                            <select id="size" name="size">
+                                <option value="all">Все размеры</option>
+                                <option value="56">56</option>
+                                <option value="62">62</option>
+                                <option value="68">68</option>
+                                <option value="74">74</option>
+                                <option value="80">80</option>
+                            </select>
+                        </div>
+
+                        <div class="filter-group">
+                            <label for="color">Цвет</label>
+                            <input type="color" id="color" name="color" value="#e8a0b4">
+                        </div>
+
+                        <div class="filter-group">
+                            <label>Цена</label>
+                            <input type="range" id="priceRange" name="price" min="0" max="5000" value="2500">
+                            <span id="priceDisplay">2500 ₽</span>
+                        </div>
+
+                        <button type="submit" class="btn">Применить фильтры</button>
+                        <button type="reset" class="btn btn-secondary">Сбросить</button>
+                    </form>
+                </aside>
+
+                <!-- Основной контент каталога -->
+                <div class="catalog-content">
+                    <div class="catalog-grid">
+                        <article class="product-card">
+                            <div class="product-image"><img src="image.jpg"></div>
+                            <h3>Футболка хлопковая</h3>
+                            <p class="product-desc">Мягкая футболка из натурального хлопка</p>
+                            <span class="product-price">990 ₽</span>
+                            <button class="btn btn-small">В корзину</button>
+                        </article>
+                        <article class="product-card">
+                            <div class="product-image"><img src="image2.jpg"></div>
+                            <h3>Демисезонная куртка</h3>
+                            <p class="product-desc">Водонепроницаемая куртка с утеплителем</p>
+                            <span class="product-price">2 490 ₽</span>
+                            <button class="btn btn-small">В корзину</button>
+                        </article>
+                        <article class="product-card">
+                            <div class="product-image"><img src="image5.jfif"></div>
+                            <h3>Кроссовки детские</h3>
+                            <p class="product-desc">Ортопедическая обувь для правильной стопы</p>
+                            <span class="product-price">1 490 ₽</span>
+                            <button class="btn btn-small">В корзину</button>
+                        </article>
+                        <article class="product-card">
+                            <div class="product-image"><img src="image4.jpg"></div>
+                            <h3>Комплект на выписку</h3>
+                            <p class="product-desc">Стильный комплект для новорожденного</p>
+                            <span class="product-price">3 900 ₽</span>
+                            <button class="btn btn-small">В корзину</button>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>Baby Boom</h4>
+                    <p>Детская одежда в Нальчике</p>
+                    <p>© 2026 Все права защищены</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Контакты</h4>
+                    <p>Адрес: пр. Ленина, 16</p>
+                    <p>Телефон: +7 (8662) 77-77-77</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Соцсети</h4>
+                    <a href="#">Instagram</a> | <a href="#">VK</a> | <a href="#">Telegram</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Отображение цены при перемещении слайдера
+        const priceRange = document.getElementById('priceRange');
+        const priceDisplay = document.getElementById('priceDisplay');
+        priceRange.addEventListener('input', function() {
+            priceDisplay.textContent = this.value + ' ₽';
+        });
+    </script>
+</body>
+</html>

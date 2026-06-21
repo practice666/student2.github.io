@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Baby Boom - Главная</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- ШАПКА САЙТА -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1>Baby Boom</h1>
+                <p class="slogan">Детская одежда в Нальчике</p>
+            </div>
+            <!-- НАВИГАЦИЯ -->
+            <nav class="nav">
+                <ul>
+                    <li><a href="index.html" class="active">Главная</a></li>
+                    <li><a href="catalog.html">Каталог</a></li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ОСНОВНОЕ СОДЕРЖАНИЕ -->
+    <main>
+        <!-- Секция: Приветствие -->
+        <section class="hero">
+            <div class="container">
+                <h2>Добро пожаловать в Baby Boom!</h2>
+                <p>Качественная детская одежда для самых маленьких жителей Нальчика</p>
+                <a href="catalog.html" class="btn">Перейти в каталог</a>
+            </div>
+        </section>
+
+        <!-- Секция: Преимущества -->
+        <section class="advantages">
+            <div class="container">
+                <h2>Почему выбирают нас</h2>
+                <div class="advantages-grid">
+                    <article class="advantage-card">
+                        <div class="icon">🌿</div>
+                        <h3>Натуральные ткани</h3>
+                        <p>Используем только гипоаллергенные материалы</p>
+                    </article>
+                    <article class="advantage-card">
+                        <div class="icon">💯</div>
+                        <h3>Гарантия качества</h3>
+                        <p>Более 13 лет на рынке детской одежды</p>
+                    </article>
+                    <article class="advantage-card">
+                        <div class="icon">🚀</div>
+                        <h3>Быстрая доставка</h3>
+                        <p>Доставим заказ по Нальчику в день оформления</p>
+                    </article>
+                    <article class="advantage-card">
+                        <div class="icon">🎨</div>
+                        <h3>Современный дизайн</h3>
+                        <p>Следим за трендами детской моды</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Секция: Отзывы (использование <article>) -->
+        <section class="reviews">
+            <div class="container">
+                <h2>Отзывы наших клиентов</h2>
+                <div class="reviews-grid">
+                    <article class="review-card">
+                        <div class="review-header">
+                            <span class="reviewer">Анна</span>
+                            <span class="rating">⭐⭐⭐⭐⭐</span>
+                        </div>
+                        <p>"Отличный магазин! Купила дочке комбинезон на зиму — очень теплый и красивый. Персонал вежливый, помогли с выбором размера."</p>
+                        <time datetime="2026-06-15">15 июня 2026</time>
+                    </article>
+                    <article class="review-card">
+                        <div class="review-header">
+                            <span class="reviewer">Сергей</span>
+                            <span class="rating">⭐⭐⭐⭐⭐</span>
+                        </div>
+                        <p>"Быстрая доставка и отличное качество. Сын носит футболки из Baby Boom уже второй год — не линяют и не растягиваются!"</p>
+                        <time datetime="2026-06-10">10 июня 2026</time>
+                    </article>
+                    <article class="review-card">
+                        <div class="review-header">
+                            <span class="reviewer">Елена</span>
+                            <span class="rating">⭐⭐⭐⭐</span>
+                        </div>
+                        <p>"Большой выбор обуви для малышей. Приятные цены и удобное расположение в центре Нальчика. Рекомендую!"</p>
+                        <time datetime="2026-06-05">5 июня 2026</time>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Секция: Мультимедиа -->
+        <section class="multimedia">
+            <div class="container">
+                <h2>Наш магазин в видео и звуке</h2>
+                
+                <!-- ВИДЕО -->
+                <div class="video-container">
+                    <h3>Видео-обзор магазина</h3>
+                    <video controls width="100%" poster="media/images/poster.jpg">
+                        <source src="media/video/promo.mp4" type="video/mp4">
+                        <p>Ваш браузер не поддерживает видео. 
+                           <a href="media/video/promo.mp4">Скачайте видео</a>
+                        </p>
+                    </video>
+                </div>
+
+                <!-- АУДИО -->
+                <div class="audio-container">
+                    <h3>Аудио-приветствие</h3>
+                    <audio controls>
+                        <source src="media/audio/jingle.mp3" type="audio/mpeg">
+                        <p>Ваш браузер не поддерживает аудио. 
+                           <a href="media/audio/jingle.mp3">Скачайте аудио</a>
+                        </p>
+                    </audio>
+                </div>
+
+                <!-- CANVAS -->
+                <div class="canvas-container">
+                    <h3>Наша миссия</h3>
+                    <canvas id="missionCanvas" width="400" height="100"></canvas>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ПОДВАЛ -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>Baby Boom</h4>
+                    <p>Детская одежда в Нальчике</p>
+                    <p>© 2026 Все права защищены</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Контакты</h4>
+                    <p>Адрес: пр. Ленина, 16</p>
+                    <p>Телефон: +7 (8662) 77-77-77</p>
+                    <p>Email: info@babyboom.ru</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Соцсети</h4>
+                    <div class="social-links">
+                        <a href="#">Instagram</a>
+                        <a href="#">VK</a>
+                        <a href="#">Telegram</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Canvas: Рисование миссии
+        const canvas = document.getElementById('missionCanvas');
+        const ctx = canvas.getContext('2d');
+        
+        // Заливка фона
+        ctx.fillStyle = '#fff0e6';
+        ctx.fillRect(0, 0, canvas.width, canvas.height);
+        
+        // Текст
+        ctx.fillStyle = '#e8a0b4';
+        ctx.font = 'bold 24px Segoe UI, sans-serif';
+        ctx.textAlign = 'center';
+        ctx.textBaseline = 'middle';
+        ctx.fillText('☀️ Дарим радость детям!', canvas.width / 2, canvas.height / 2);
+        
+        // Украшение
+        ctx.fillStyle = '#ffd93d';
+        ctx.beginPath();
+        ctx.arc(50, 50, 20, 0, Math.PI * 2);
+        ctx.fill();
+        
+        ctx.fillStyle = '#ff6b6b';
+        ctx.beginPath();
+        ctx.arc(350, 50, 15, 0, Math.PI * 2);
+        ctx.fill();
+    </script>
+</body>
+</html>
